@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        div{
+            background-color: rgb(10, 71, 10);
+            height: 400px;
+            width: 600px;
+            padding: 50px;
+        }
+
+        h1{
+            text-transform: capitalize;
+            color: white;
+            
+        }
+
+        p{
+            color: #0af9d1;
+            display: none;
+        }
+
+        button{
+            color: white;
+            background-color: yellowgreen;
+            border-radius: 30px;
+        }
+        input{
+            border: rgb(208, 14, 163) solid 3px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div>
+
+        <h1>lorem</h1>
+
+        <input id="inp" type="text">
+        <p id="pp"></p>
+
+        <button id="btn">submit</button>
+        <p id="p">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam asperiores dolores cum fuga eius omnis cupiditate tenetur vitae consequatur laborum, blanditiis unde! Sapiente culpa vero ullam sunt a explicabo asperiores?</p>
+
+
+        
+    </div>
+
+
+    <script>
+
+        
+
+         let btn = document.getElementById('btn')
+
+         
+
+         let pp = document.getElementById('pp')
+
+         btn.addEventListener("click" , function(){
+
+             let name = document.getElementById('inp').value
+             let p = document.getElementById('p')
+
+            if(name == ""){
+           document.getElementById('pp').innerHTML = "Name is Nessesary. Please enter your name."
+             pp.style.display = "block"
+             p.style.display = "none"
+             
+             
+
+}
+
+  else {
+    pp.style.display = "none"
+             p.style.display = "block"
+
+}
+         })
+         
+
+    </script>
+</body>
+</html>
